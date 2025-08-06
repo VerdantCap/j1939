@@ -1,0 +1,23 @@
+# Core dependencies for J1939 CAN Traffic Analyzer
+# MF4 file reading (optional but recommended)
+asammdf>=7.0.0
+
+# Data analysis and processing
+numpy>=1.20.0
+pandas>=1.3.0
+
+# Statistical analysis
+scipy>=1.7.0
+
+# Optional: Enhanced CAN analysis
+python-can>=4.0.0
+
+# Optional: Additional file format support
+h5py>=3.0.0
+
+# Development and testing (optional)
+pytest>=6.0.0
+pytest-cov>=2.0.0
+
+# Documentation (optional)
+sphinx>=4.0.0
